@@ -1,0 +1,167 @@
+/* Configurações Globais e Cores da Marca */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+    background-color: #fcf8f2;
+    color: #4a3b32;
+    padding: 20px 5%;
+}
+
+h1 {
+    text-align: center;
+    color: #c97d5d;
+    font-size: 2.8rem;
+    margin-top: 20px;
+    text-transform: capitalize;
+}
+
+p {
+    text-align: center;
+    font-style: italic;
+    color: #8c7365;
+    margin-bottom: 30px;
+}
+
+/* Topo de Navegação */
+.botoes-topo {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-bottom: 40px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.botoes-topo a {
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+}
+
+.btn-login {
+    background-color: transparent;
+    color: #c97d5d;
+    border: 2px solid #c97d5d;
+}
+
+.btn-login:hover {
+    background-color: #c97d5d;
+    color: #ffffff;
+}
+
+.btn-cart {
+    background-color: #e5a93c;
+    color: #ffffff;
+    border: 2px solid #e5a93c;
+}
+
+.btn-cart:hover {
+    background-color: #cd922a;
+    border-color: #cd922a;
+}
+
+/* VITRINE DE DOCES (Grade Responsiva) */
+.vitrine-doces {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Cards dos Doces */
+.card-doce {
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    transition: transform 0.2s ease;
+}
+
+.card-doce:hover {
+    transform: translateY(-5px);
+}
+
+.card-doce img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    background-color: #f3e9dc;
+}
+
+.card-doce h3 {
+    margin-top: 15px;
+    font-size: 1.25rem;
+    color: #4a3b32;
+}
+
+.descricao-doce {
+    font-size: 0.88rem;
+    color: #7a6558;
+    margin-top: 8px;
+    margin-bottom: 15px;
+    text-align: left;
+    flex-grow: 1; /* Garante alinhamento dos botões */
+}
+
+/* Container de Preço e Botão */
+.preco-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    border-top: 1px solid #f3e9dc;
+    padding-top: 12px;
+}
+
+.preco-doce {
+    font-weight: bold;
+    color: #c97d5d;
+    font-size: 1.2rem;
+}
+
+.seletor-quantidade-card {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.85rem;
+}
+
+.seletor-quantidade-card input {
+    width: 45px;
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    text-align: center;
+}
+
+/* 👉 ATUALIZADO: Cor Marrom Chocolate Premium da marca */
+.btn-adicionar-card {
+    background-color: #4A2E1B;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 0.2s ease;
+}
+
+/* Efeito ao passar o mouse por cima (Tom chocolate mais intenso) */
+.btn-adicionar-card:hover {
+    background-color: #362113;
+}

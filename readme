@@ -1,0 +1,24 @@
+# 🧁 Dr. Doces - Cardápio e Carrinho de Compras
+
+Este é o sistema web da Dr. Doces, uma plataforma interativa onde os clientes podem navegar por uma vitrine de doces artesanais, gerenciar um carrinho de compras com seletores de quantidade, realizar cadastro ou login e simular a finalização do pedido com opções de entrega e pagamento.
+
+---
+
+## 📁 Estrutura do Projeto
+
+O sistema é dividido de forma independente para cada tela:
+
+*   **Vitrine (`index.html`, `estilo.css`, `script.js`)**: Exibe os 6 doces artesanais da loja com controle de quantidades e contador de itens no topo. Os botões seguem a identidade visual marrom chocolate (`#4A2E1B`).
+*   **Autenticação (`login.html`, `estilo-login.css`, `script-login.js`)**: Controla a criação de novas contas e a entrada de clientes utilizando um banco de dados simulado.
+*   **Checkout (`carrinho.html`, `stilo-carrinho.css`, `script-carrinho.js`)**: Exibe a listagem dos doces escolhidos, calcula o valor total do pedido e recolhe os dados de envio (Delivery ou Retirada) e a forma de pagamento.
+
+---
+
+## 🧠 Recursos Técnicos Utilizados
+
+1.  **Seletores Modernos**: Toda a manipulação de elementos do HTML é feita utilizando a sintaxe nativa do CSS através do método `document.querySelector("#id")`.
+2.  **Recursividade**: O cálculo matemático para somar o valor total dos produtos e a busca de e-mails cadastrados no sistema são processados através de funções recursivas.
+3.  **Persistência Local (LocalStorage)**: Os dados do carrinho, a lista de usuários cadastrados e o controle de qual cliente está logado ficam guardados em tempo real na memória do navegador.
+4.  **Feedback de Interface**: Quando o cliente clica para comprar, o botão exibe temporariamente o texto *"Adicionado! ✓"* antes de resetar o campo de quantidade de volta para 1.
+
+---

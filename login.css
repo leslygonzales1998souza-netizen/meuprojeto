@@ -1,0 +1,108 @@
+/* Configurações Globais herdadas */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+    background-color: #fcf8f2;
+    color: #4a3b32;
+    padding: 20px;
+}
+
+/* Botão Voltar */
+.botoes-topo {
+    max-width: 450px;
+    margin: 20px auto 0 auto;
+}
+
+.btn-login {
+    text-decoration: none;
+    color: #c97d5d;
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+/* Estrutura do Card de Login */
+.carrinho-pagina {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    overflow: hidden;
+}
+
+.carrinho-topo {
+    background-color: #c97d5d;
+    padding: 20px;
+    text-align: center;
+}
+
+.carrinho-topo h2 {
+    color: #ffffff;
+    font-size: 1.3rem;
+}
+
+/* Formulário e Inputs */
+form {
+    padding: 25px;
+}
+
+.campo-grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 15px;
+}
+
+.campo-grupo label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #4a3b32;
+}
+
+.campo-grupo input {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+    font-size: 0.95rem;
+    transition: border-color 0.2s;
+}
+
+.campo-grupo input:focus {
+    border-color: #e5a93c;
+}
+
+/* Botões do Formulário */
+.btn-finalizar {
+    width: 100%;
+    background-color: #e5a93c;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.btn-finalizar:hover {
+    background-color: #cd922a;
+}
+
+.btn-fechar {
+    background: transparent;
+    border: 2px solid #b23b3b;
+    color: #b23b3b;
+    padding: 8px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-fechar:hover {
+    background-color: #b23b3b;
+    color: white;
+}
